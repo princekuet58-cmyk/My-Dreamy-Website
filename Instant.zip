@@ -1,0 +1,25 @@
+<body>
+    <canvas id="neonGridCanvas"></canvas>
+
+    <div class="controls">
+        <button class="control-btn" onclick="toggleFlow()">
+            <span id="flowState">⏸️ PAUSE FLOW</span>
+        </button>
+        <button class="control-btn" onclick="toggleNoise()">
+            <span id="noiseState">✨ ADD NOISE</span>
+        </button>
+        <button class="control-btn" onclick="toggleCameraLock()">
+            <span id="cameraLock">👁️ UNLOCK VIEW</span>
+        </button>
+    </div>
+
+    <div class="data-status">
+        <span class="status-label">DATA STREAM:</span>
+        <span id="statusValue" class="status-indicator active">ACTIVE</span>
+    </div>
+
+    <div class="inspiration-credit">
+        NEON GRID 
+        <a href="#" target="_blank">// SYNTHESIS ENGINE</a>
+    </div>
+</body>
